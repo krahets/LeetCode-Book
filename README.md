@@ -56,6 +56,12 @@
 3. [面试经典 150 题](https://leetcode.cn/studyplan/top-interview-150/)：150 道经典面试力扣题。
 4. [LeetCode-75](https://leetcode.cn/studyplan/leetcode-75/)：精选 75 道面试核心题目。
 
+运行现有的 Python 二叉树层序遍历示例，查看广度优先搜索按层分组的节点结果。
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/krahets/LeetCode-Book?entrypoint=selected_coding_interview/codes/python/lc_102_binary_tree_level_order_traversal.py)
+
 对初学者刷题的一些建议：
 
 1. 建议每日刷 2～3 题。若能轻松完成，可以尝试增加至 5～8 题。
